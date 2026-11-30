@@ -13,5 +13,4 @@
 \contentsline {subsection}{\numberline {3.7}Signalliste}{11}{subsection.3.7}%
 \contentsline {section}{\numberline {4}Bedienungsanleitung}{13}{section.4}%
 \contentsline {section}{\numberline {5}Fazit und Ausblick}{14}{section.5}%
-\contentsline {section}{\nonumberline Literatur}{II}{section*.1}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
